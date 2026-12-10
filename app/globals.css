@@ -1,35 +1,46 @@
-@import "tailwindcss";
+
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  background: #000;
+  color: #f5f5f7;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }
 
-/* Regras pedidas no Lab 9 ("Editar layout.tsx", passo 5).
-   O Tailwind apaga os estilos por defeito dos títulos e listas,
-   por isso voltamos a dar-lhes tamanho, negrito e bullets. */
-h1 {
-  font-weight: bold;
-  font-size: 24px;
+/* menu sem bolinhas, links cinza-claro */
+nav ul { list-style: none; margin: 0; }
+nav a { color: #a1a1a6; }
+nav a:hover { color: #f5f5f7; }
+
+/* caixa principal transparente: fica tudo em preto */
+.bg-blue-200 { background: transparent; }
+
+/* cards cinza-escuro, sem sombra */
+.bg-white { background: #1d1d1f; color: #f5f5f7; }
+.shadow-md, .shadow-lg { box-shadow: none; }
+
+/* botões principais: azul Apple, arredondados */
+.bg-blue-500, .bg-green-600 { background: #0071e3; color: #fff; border-radius: 980px; }
+.bg-blue-500:hover, .bg-green-600:hover { background: #0077ed; }
+
+/* botões secundários: cinza */
+.bg-pink-500, .bg-gray-300, .bg-gray-700 { background: #2c2c2e; color: #f5f5f7; border-radius: 980px; }
+.bg-pink-500:hover, .bg-gray-300:hover, .bg-gray-700:hover { background: #3a3a3c; }
+
+/* links azuis e cores do contador */
+.text-blue-700 { color: #2997ff; }
+.text-red-600, .text-red-700 { color: #ff453a; }
+.text-yellow-500 { color: #ffd60a; }
+.text-green-600 { color: #30d158; }
+
+/* inputs e selects escuros */
+input, select {
+  background: #1d1d1f;
+  color: #f5f5f7;
+  border-color: #424245;
 }
 
-h2 {
-  font-weight: bold;
-}
-
-p {
-  margin: 12px 0;
-}
-
-ul {
-  list-style: disc;
-  margin: 12px 0 0 24px;
-}
-
-li {
-  margin-top: 6px;
-}
-
-nav ul {
-  list-style: none;
-  margin: 0;
+/* logos pretos ficavam invisíveis no fundo preto → invert(1) põe-nos brancos */
+img[alt$="GitHub"], img[alt$="GitHub Pages"], img[alt$="Next.js"],
+img[alt$="Vercel"], img[alt$="JSON"] {
+  filter: invert(1);
 }
