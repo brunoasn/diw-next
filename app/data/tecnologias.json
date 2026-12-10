@@ -1,0 +1,16 @@
+[
+  { "id": 1, "title": "HTML", "image": "html.svg", "description": "Linguagem de marcação que define a estrutura das páginas web.", "rating": 4 },
+  { "id": 2, "title": "CSS", "image": "css.svg", "description": "Folhas de estilo que definem cores, tamanhos e layout (flex, grid).", "rating": 4 },
+  { "id": 3, "title": "Tailwind CSS", "image": "tailwind.svg", "description": "Framework de classes utilitárias de CSS, usadas no atributo className.", "rating": 5 },
+  { "id": 4, "title": "JavaScript", "image": "javascript.svg", "description": "Linguagem de programação que dá lógica e interatividade às páginas.", "rating": 5 },
+  { "id": 5, "title": "TypeScript", "image": "typescript.svg", "description": "JavaScript com tipos, que ajuda a apanhar erros antes de correr o código.", "rating": 4 },
+  { "id": 6, "title": "JSON", "image": "json.svg", "description": "Formato de texto para guardar e trocar dados entre sistemas.", "rating": 3 },
+  { "id": 7, "title": "API RESTful", "image": "api.svg", "description": "Forma de sistemas comunicarem por HTTP (GET, POST, PUT, DELETE).", "rating": 4 },
+  { "id": 8, "title": "Swagger", "image": "swagger.svg", "description": "Página que documenta e permite testar os endpoints de uma API (OpenAPI).", "rating": 3 },
+  { "id": 9, "title": "GitHub", "image": "github.svg", "description": "Plataforma para guardar repositórios git e controlar versões do código.", "rating": 5 },
+  { "id": 10, "title": "Codespaces", "image": "codespaces.svg", "description": "Ambiente VS Code na nuvem, ligado a um repositório GitHub.", "rating": 4 },
+  { "id": 11, "title": "GitHub Pages", "image": "githubpages.svg", "description": "Alojamento gratuito de sites estáticos a partir de um repositório.", "rating": 3 },
+  { "id": 12, "title": "React.js", "image": "react.svg", "description": "Biblioteca JavaScript para criar interfaces com componentes reutilizáveis.", "rating": 5 },
+  { "id": 13, "title": "Next.js", "image": "nextjs.svg", "description": "Framework React com rotas automáticas pelas pastas e APIs.", "rating": 5 },
+  { "id": 14, "title": "Vercel", "image": "vercel.svg", "description": "Plataforma para pôr apps Next.js online (deploy) a partir do GitHub.", "rating": 4 }
+]

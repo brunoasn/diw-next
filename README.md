@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# diw-next — Labs 9, 10 e 11 de DIW (React & Next.js)
 
-## Getting Started
+App Next.js feita com a matéria das aulas de React (aulas 10, 11 e 13).
 
-First, run the development server:
+**App no Vercel:** _(cola aqui o link depois do deploy)_
 
-```bash
+## Rotas (páginas)
+
+| Rota | Ficheiro | Lab | O que tem |
+|---|---|---|---|
+| `/` | `app/page.tsx` | 9 | página de chegada, `MagiaDoJSX`, botões `Like` |
+| `/sobre` | `app/sobre/page.tsx` | 9 | página simples |
+| `/caracteristicas` | `app/caracteristicas/page.tsx` | 9 | array + `.map()` + evento `onClick` |
+| `/tecnologias` | `app/tecnologias/page.tsx` | 9/10 | JSON + `TecnologiaCard` + `<Image>` |
+| `/tecnologias/[id]` | `app/tecnologias/[id]/page.tsx` | 10 | rota dinâmica + `TecnologiaDetailsCard` |
+| `/contador` | `app/contador/page.tsx` | 10 | componente `Contador` (0-10, cores, histórico) |
+| `/input` | `app/input/page.tsx` | 10 | input, select, lista de tarefas |
+| `/categorias` | `app/categorias/page.tsx` | 10 | categorias da API |
+| `/categorias/[nome]` | `app/categorias/[nome]/page.tsx` | 10 | produtos de uma categoria |
+| `/produtos` | `app/produtos/page.tsx` | 11 | loja: pesquisa, ordenação, modal, carrinho, compra |
+| `/produtos/[id]` | `app/produtos/[id]/page.tsx` | 11 | detalhe de um produto |
+
+## Componentes (`components/`)
+
+- `MagiaDoJSX`: JSX e strings em variáveis
+- `Like`: likes com `useState` + `useEffect` + `localStorage` (prop `nome`)
+- `ContadorPersonalizado`: likes de uma tecnologia (prop `title`)
+- `TecnologiaCard` / `TecnologiaDetailsCard`: cards das tecnologias
+- `Contador`: contador do Lab 10
+- `Relogio`: horas no footer (`setInterval` dentro de `useEffect`)
+- `ProdutoCard` / `ProdutoDetalhe`: cards da loja
+
+## Outros ficheiros
+
+- `models/interfaces.ts`: interfaces `Tecnologia`, `Product`, `Rating`, `Categoria`
+- `lib/api.ts`: URL da API, `fetcher` do `useSWR` e função para o link das imagens
+- `app/data/tecnologias.json`: dados das tecnologias
+- `public/tecnologias/`: logótipos SVG (Simple Icons)
+
+## Correr
+
+```sh
+npm install --legacy-peer-deps
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
