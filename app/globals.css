@@ -28,3 +28,8 @@ ul {
 li {
   margin-top: 6px;
 }
+
+nav ul {
+  list-style: none;
+  margin: 0;
+}
